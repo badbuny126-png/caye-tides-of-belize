@@ -33,7 +33,7 @@ The current prototype is not a battle simulator and contains no historical chara
 ## Asset policy
 Use original procedural assets or assets with licenses that explicitly permit intended use. Track creator, source, license, attribution and modifications in ASSET_REGISTER.md. Do not copy Unity Asset Store packages directly into Babylon.js; packages may require permitted model export and Blender conversion.
 
-See ASSET_REGISTER.md, CLAUDE_HANDOFF.md and docs/ROADMAP.md.
+See ASSET_REGISTER.md, docs/HISTORY_NOTES.md, CLAUDE_HANDOFF.md, CLAUDE_START_HERE.md and docs/ROADMAP.md.
 ## Performance targets
 - iPhone 14 Pro-class mobile browser and modern desktop browsers
 - Aim for stable 30 FPS on mobile; 60 FPS where practical
