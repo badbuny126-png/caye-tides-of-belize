@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"/>
+<meta name="theme-color" content="#0a2932"/><meta name="description" content="CAYE: 1798 — a historical open-world adventure inspired by St. George's Caye, Belize."/>
+<title>CAYE: 1798 — St. George's Caye</title></head>
+<body><main id="game-shell"><canvas id="renderCanvas" aria-label="3D game world"></canvas>
+<div id="loading" class="overlay"><div class="loading-mark">C</div><p>Preparing the cay...</p><div class="loading-track"><span></span></div></div>
+<header class="hud-top"><div class="brand"><span class="brand-mark">C</span><div><strong>CAYE: 1798</strong><small>ST. GEORGE'S CAYE · BELIZE</small></div></div><div class="chapter">FIELD NOTES <span>01 / THE SHORELINE</span></div></header>
+<section class="mission-card"><span class="eyebrow">CURRENT OBJECTIVE</span><strong id="objective-title">Explore the shoreline</strong><p id="objective-copy">Walk the beach and get to know the island.</p><div class="objective-progress"><span id="progress-fill"></span></div></section>
+<div class="interaction-hint">WASD / arrows to move · drag to look</div><div class="crosshair"></div>
+<div class="controls-help"><span>W A S D</span> MOVE <i></i> <span>DRAG</span> LOOK</div>
+<div class="mobile-controls"><div class="joystick" id="joystick"><div class="stick" id="stick"></div></div><button id="look-mode" class="look-button">LOOK</button></div>
+<button id="reset-view" class="reset-button" title="Reset camera">↺</button>
+<footer class="hud-bottom"><span>PROTOTYPE BUILD 0.1.0</span><span>AN EXPLORATION OF BELIZEAN HISTORY</span></footer><div id="toast" class="toast" role="status"></div></main>
+<script type="module" src="/src/main.ts"></script></body></html>
