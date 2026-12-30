@@ -36,7 +36,7 @@ src/main.ts creates procedural island terrain, PBR materials, beach shelf, palms
 
 ### P3 — Historical experience
 - Research credible sources for 1798 and the social groups involved.
-- Represent Baymen, enslaved Africans, free people of colour and Black West India Regiment members carefully; avoid a Baymen-only narrative.
+- Represent Baymen, enslaved Africans and free people of colour carefully; avoid a Baymen-only narrative. Research the documented dispatch of officers and drummers of the 6th West India Regiment separately from proof of the regiment's actual September deployment.
 - Separate sourced history from interpretive reconstruction and fictional dialogue.
 - Do not invent exact battle positions, casualty figures, dialogue or troop choreography.
 - Add journal/archive with source notes.
