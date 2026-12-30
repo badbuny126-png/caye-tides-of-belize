@@ -8,6 +8,14 @@ These are candidates only; none is imported into the build yet. Re-open each lis
 - **Free beach models** — palms, shells, buoys and coastal props; source claims CC0, verify per model. https://mint.gg/free-3d-models
 - **Free tropical island models** — island forms, huts, docks and palms; source claims CC0, verify per model. https://mint.gg/free-3d-models/tropical-island-models
 
+## Character and boat model candidates
+- **3D Character Rigged — THEUNSEENVULGA**: CC0, includes GLTF/FBX/OBJ and can be animated via Mixamo; about 76k triangles, so retopology/LOD is recommended. https://theunseenvulga.itch.io/3d-character-riggedema
+- **Base Bodies — Vinish.Dev**: 12 rigged GLB humanoid bases, CC BY 4.0; requires attribution and period clothing must be created separately. https://vinish.dev/free-3d-models/base-bodies
+- **Character animation library — Vinish.Dev**: rigged male/female mannequins with 36 clips, CC BY 4.0; useful for testing the animation pipeline, not final historical characters. https://vinish.dev/free-3d-models/character-animations
+- **Tidal lateen survey skiff**: shallow wooden boat with triangular sail, static GLB, CC0. Good placeholder shape; do not claim historical accuracy. https://3dassets.dev/assets/tidal-lateen-survey-skiff
+- **Flat-Bottomed Boat — Tevy**: small weathered wooden boat, CC0 1.0, 650 triangles and LODs; useful as a dory/utility-boat starting point, subject to visual review. https://tevy.dev/models/flat-bottom-boat
+- **Two-Masted Schooner — Mint**: GLB, source lists CC0 1.0; candidate for distant vessel silhouette after historical review. https://mint.gg/free-3d-models/two-masted-schooner
+
 ## Character controller references
 - Babylon.js third-person controller sample: https://github.com/jordanwmp/babylonjs-third-person-character-controller — inspect repository LICENSE before copying.
 - BabylonJS CharacterController: https://github.com/ssatguru/BabylonJS-CharacterController — inspect LICENSE and dependencies before copying.
