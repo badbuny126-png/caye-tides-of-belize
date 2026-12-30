@@ -26,7 +26,7 @@ Production: `npm run build`, then `npm run preview`.
 - First exploration objective
 
 ## Historical integrity
-The Battle of St. George's Caye took place on 10 September 1798. The finished game must avoid reducing the history to a single-group story. Research and represent the roles and lived experiences of Baymen, enslaved Africans, free people of colour, and Black West India Regiment members with care. Separate documented history, interpretation and fictional gameplay. Do not present invented dialogue, exact troop positions or speculative battle choreography as established fact.
+The Battle of St. George's Caye took place on 10 September 1798. The finished game must avoid reducing the history to a single-group story. Research and represent the roles and lived experiences of Baymen, enslaved Africans and free people of colour with care. Verify the exact role and deployment of West India Regiment personnel from primary records before depicting them. Separate documented history, interpretation and fictional gameplay. Do not present invented dialogue, exact troop positions or speculative battle choreography as established fact.
 
 The current prototype is not a battle simulator and contains no historical characters, weapons or combat.
 
